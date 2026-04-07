@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="24dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:text="Page 1: Product Selection"
+        android:textSize="22sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="24dp"
+        android:text="Choose a car:"
+        android:textSize="18sp" />
+
+    <Button
+        android:id="@+id/btnCar1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Toyota Corolla - $25,000" />
+
+    <Button
+        android:id="@+id/btnCar2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="12dp"
+        android:text="Honda Civic - $27,000" />
+
+    <Button
+        android:id="@+id/btnCar3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="BMW 320i - $42,000" />
+
+</LinearLayout>
